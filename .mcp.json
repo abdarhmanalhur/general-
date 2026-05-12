@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "google-ads": {
+      "type": "http",
+      "url": "https://mcpgooads.batteryswap.cc/mcp"
+    },
+    "google-search-console": {
+      "type": "http",
+      "url": "https://mcpgooads.batteryswap.cc/gsc/mcp"
+    },
+    "google-tag-manager": {
+      "type": "http",
+      "url": "https://gtm-mcp.stape.ai/mcp"
+    },
+    "google-maps-profi": {
+      "type": "http",
+      "url": "https://mcpgooads.batteryswap.cc/gbp/mcp"
+    },
+    "n8n-mcp": {
+      "type": "sse",
+      "url": "https://mcpgooads.batteryswap.cc/N8NMCP/sse"
+    },
+    "s3-aws": {
+      "type": "http",
+      "url": "https://mcpgooads.batteryswap.cc/s3/mcp"
+    },
+    "wordpress-mcp": {
+      "type": "http",
+      "url": "https://mcpgooads.batteryswap.cc/wp/mcp"
+    }
+  }
+}
